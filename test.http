@@ -1,0 +1,10 @@
+POST http://localhost:8080/payment
+Content-Type: application/json
+
+{
+  "transactionId": "TXN1001",
+  "customerId": "CUST101",
+  "merchantId": "AMAZON",
+  "amount": 4999.99,
+  "currency": "INR"
+}
