@@ -1,4 +1,4 @@
-# SmartPay
+# SmartPay – Intelligent Payment Gateway Routing System
 
 SmartPay is a Spring Boot based intelligent payment routing system.
 
