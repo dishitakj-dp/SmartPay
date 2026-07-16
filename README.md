@@ -1,3 +1,11 @@
+## Overview
+
+SmartPay is a Spring Boot backend application that intelligently routes payment requests across multiple payment gateways such as HDFC, ICICI, and Stripe.
+
+The routing engine selects the healthiest gateway using success rate and latency metrics while automatically avoiding unhealthy gateways through a Circuit Breaker pattern.
+
+The project demonstrates backend system design concepts commonly used in fintech applications.
+
 # SmartPay – Intelligent Payment Gateway Routing System
 
 SmartPay is a Spring Boot based intelligent payment routing system.
