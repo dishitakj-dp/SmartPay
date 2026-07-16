@@ -88,3 +88,7 @@ Routing Engine
           │
           ▼
  Circuit Breaker
+
+ ## Swagger Documentation
+
+![Swagger](screenshots/swagger.png)
