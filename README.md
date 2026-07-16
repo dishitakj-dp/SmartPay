@@ -64,3 +64,27 @@ model
 circuitbreaker
 
 config
+
+## Architecture
+
+Client
+   │
+   ▼
+Payment Controller
+   │
+   ▼
+Payment Service
+   │
+   ▼
+Routing Engine
+   │
+   ├── ICICI
+   ├── HDFC
+   └── Stripe
+
+          │
+          ▼
+   Metrics Service
+          │
+          ▼
+ Circuit Breaker
